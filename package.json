@@ -19,14 +19,14 @@
 		"baseline widely available, safari 15"
 	],
 	"devDependencies": {
-		"@11ty/eleventy": "^3.1.8",
-		"@babel/core": "^8.1.8",
+		"@11ty/eleventy": "^3.2.0",
+		"@babel/core": "^8.1.9",
 		"@babel/preset-env": "^8.1.5",
 		"del": "^9.0.1",
 		"editorconfig-checker": "^7.0.0",
 		"esbuild": "^0.28.2",
 		"html-minifier-terser": "^7.2.0",
-		"js-yaml": "^5.6.0",
+		"js-yaml": "^5.6.1",
 		"lightningcss": "^1.33.0",
 		"node-id3": "^0.2.9",
 		"pretty-data": "^0.40.0"
